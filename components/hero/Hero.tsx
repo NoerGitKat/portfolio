@@ -30,6 +30,7 @@ function Hero({ imageSrc }: { imageSrc: string }) {
           width={375}
           height={375}
           alt="Noer Profile"
+          loading="eager"
         />
         <aside
           onClick={(e) => {
