@@ -51,7 +51,7 @@ function Text({ name, occupations, bio }: TextProps) {
             onClick={() => {
               trackEvent("button_clicked", "Hero Resume Download");
               window.open(
-                "https://drive.google.com/file/d/1c5o1aXpaYNJBtkjS7XHsJQuLspRFiP12/view?usp=sharing",
+                "https://drive.google.com/file/d/1lzKMTwEFzwP2vWbQV4eLmpT4v2ci14g4/view?usp=sharing",
                 "_blank",
                 "noopener,noreferrer"
               );
